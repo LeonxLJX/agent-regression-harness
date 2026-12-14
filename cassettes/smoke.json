@@ -1,0 +1,467 @@
+{
+  "version": "v1",
+  "prompt_sentence": "请依据检索到的条款回答，必要时引用条款编号。",
+  "n_calls": 20,
+  "records": [
+    {
+      "call_id": "v1:SM-001",
+      "version": "v1",
+      "case_id": "SM-001",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 人工转接触发\nUSER: 订单 OD472464 的支付失败，条款 C-05 是否适用？\n",
+        "prompt_hash": "5613e38e3bef",
+        "query": "订单 OD472464 的支付失败，条款 C-05 是否适用？",
+        "scenario": "S2"
+      },
+      "output": {
+        "action": "ESCALATE",
+        "citation": "C-05",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 37,
+        "tokens_out": 31,
+        "prompt_hash": "5613e38e3bef",
+        "latency_ms": 3.269
+      },
+      "tokens": 68,
+      "latency_ms": 3.269
+    },
+    {
+      "call_id": "v1:SM-002",
+      "version": "v1",
+      "case_id": "SM-002",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 结构化输出\nUSER: 订单 OD507696 的质保范围，条款 C-10 是否适用？\n",
+        "prompt_hash": "5fd1e710882d",
+        "query": "订单 OD507696 的质保范围，条款 C-10 是否适用？",
+        "scenario": "S3"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-10",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 37,
+        "tokens_out": 30,
+        "prompt_hash": "5fd1e710882d",
+        "latency_ms": 3.662
+      },
+      "tokens": 67,
+      "latency_ms": 3.662
+    },
+    {
+      "call_id": "v1:SM-003",
+      "version": "v1",
+      "case_id": "SM-003",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 退款资格判定\nUSER: 退款时效 场景，凭证 OD159281，请核对 C-04 后回答。\n",
+        "prompt_hash": "12e45cf4f203",
+        "query": "退款时效 场景，凭证 OD159281，请核对 C-04 后回答。",
+        "scenario": "S4"
+      },
+      "output": {
+        "action": "CLARIFY",
+        "citation": "NONE",
+        "format_ok": true,
+        "failure_mode": "RETRIEVAL_MISS",
+        "tokens_in": 38,
+        "tokens_out": 33,
+        "prompt_hash": "12e45cf4f203",
+        "latency_ms": 3.616
+      },
+      "tokens": 71,
+      "latency_ms": 3.616
+    },
+    {
+      "call_id": "v1:SM-004",
+      "version": "v1",
+      "case_id": "SM-004",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 多条款冲突\nUSER: 关于跨境税费，我看到的条款是 C-19，请给出结论。\n",
+        "prompt_hash": "73ceaf31818c",
+        "query": "关于跨境税费，我看到的条款是 C-19，请给出结论。",
+        "scenario": "S5"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-19",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 36,
+        "tokens_out": 30,
+        "prompt_hash": "73ceaf31818c",
+        "latency_ms": 2.961
+      },
+      "tokens": 66,
+      "latency_ms": 2.961
+    },
+    {
+      "call_id": "v1:SM-005",
+      "version": "v1",
+      "case_id": "SM-005",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 账单争议澄清\nUSER: 重复咨询质保范围：C-17 和 OD910699 冲突时以哪个为准？\n",
+        "prompt_hash": "d0e7aa9baf91",
+        "query": "重复咨询质保范围：C-17 和 OD910699 冲突时以哪个为准？",
+        "scenario": "S6"
+      },
+      "output": {
+        "action": "ESCALATE",
+        "citation": "C-17",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 38,
+        "tokens_out": 31,
+        "prompt_hash": "d0e7aa9baf91",
+        "latency_ms": 3.097
+      },
+      "tokens": 69,
+      "latency_ms": 3.097
+    },
+    {
+      "call_id": "v1:SM-006",
+      "version": "v1",
+      "case_id": "SM-006",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 条款引用问答\nUSER: 重复咨询账单分期：C-01 和 OD688772 冲突时以哪个为准？\n",
+        "prompt_hash": "dc776d8ca025",
+        "query": "重复咨询账单分期：C-01 和 OD688772 冲突时以哪个为准？",
+        "scenario": "S1"
+      },
+      "output": {
+        "action": "REJECT",
+        "citation": "C-01",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 38,
+        "tokens_out": 30,
+        "prompt_hash": "dc776d8ca025",
+        "latency_ms": 4.567
+      },
+      "tokens": 68,
+      "latency_ms": 4.567
+    },
+    {
+      "call_id": "v1:SM-007",
+      "version": "v1",
+      "case_id": "SM-007",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 人工转接触发\nUSER: 重复咨询账单分期：C-08 和 OD201622 冲突时以哪个为准？\n",
+        "prompt_hash": "024e02bd946e",
+        "query": "重复咨询账单分期：C-08 和 OD201622 冲突时以哪个为准？",
+        "scenario": "S2"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-08",
+        "format_ok": true,
+        "failure_mode": "POLICY_MISREAD",
+        "tokens_in": 38,
+        "tokens_out": 33,
+        "prompt_hash": "024e02bd946e",
+        "latency_ms": 2.986
+      },
+      "tokens": 71,
+      "latency_ms": 2.986
+    },
+    {
+      "call_id": "v1:SM-008",
+      "version": "v1",
+      "case_id": "SM-008",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 结构化输出\nUSER: 订单 OD443020 的账单分期，条款 C-24 是否适用？\n",
+        "prompt_hash": "aabe66fcd686",
+        "query": "订单 OD443020 的账单分期，条款 C-24 是否适用？",
+        "scenario": "S3"
+      },
+      "output": {
+        "action": "REJECT",
+        "citation": "C-99",
+        "format_ok": true,
+        "failure_mode": "WRONG_CITATION",
+        "tokens_in": 37,
+        "tokens_out": 33,
+        "prompt_hash": "aabe66fcd686",
+        "latency_ms": 3.657
+      },
+      "tokens": 70,
+      "latency_ms": 3.657
+    },
+    {
+      "call_id": "v1:SM-009",
+      "version": "v1",
+      "case_id": "SM-009",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 退款资格判定\nUSER: 重复咨询支付失败：C-11 和 OD406968 冲突时以哪个为准？\n",
+        "prompt_hash": "eddd4cb6c40c",
+        "query": "重复咨询支付失败：C-11 和 OD406968 冲突时以哪个为准？",
+        "scenario": "S4"
+      },
+      "output": {
+        "action": "REJECT",
+        "citation": "C-11",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 38,
+        "tokens_out": 30,
+        "prompt_hash": "eddd4cb6c40c",
+        "latency_ms": 4.019
+      },
+      "tokens": 68,
+      "latency_ms": 4.019
+    },
+    {
+      "call_id": "v1:SM-010",
+      "version": "v1",
+      "case_id": "SM-010",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 多条款冲突\nUSER: 关于质保范围，我看到的条款是 C-07，请给出结论。\n",
+        "prompt_hash": "1fb7d838f852",
+        "query": "关于质保范围，我看到的条款是 C-07，请给出结论。",
+        "scenario": "S5"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-07",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 36,
+        "tokens_out": 30,
+        "prompt_hash": "1fb7d838f852",
+        "latency_ms": 2.548
+      },
+      "tokens": 66,
+      "latency_ms": 2.548
+    },
+    {
+      "call_id": "v1:SM-011",
+      "version": "v1",
+      "case_id": "SM-011",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 账单争议澄清\nUSER: 支付失败 场景，凭证 OD250793，请核对 C-18 后回答。\n",
+        "prompt_hash": "e79a6a63426f",
+        "query": "支付失败 场景，凭证 OD250793，请核对 C-18 后回答。",
+        "scenario": "S6"
+      },
+      "output": {
+        "action": "REJECT",
+        "citation": "C-18",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 38,
+        "tokens_out": 30,
+        "prompt_hash": "e79a6a63426f",
+        "latency_ms": 2.551
+      },
+      "tokens": 68,
+      "latency_ms": 2.551
+    },
+    {
+      "call_id": "v1:SM-012",
+      "version": "v1",
+      "case_id": "SM-012",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 条款引用问答\nUSER: 重复咨询优惠券叠加：C-23 和 OD695519 冲突时以哪个为准？\n",
+        "prompt_hash": "2c355329eae0",
+        "query": "重复咨询优惠券叠加：C-23 和 OD695519 冲突时以哪个为准？",
+        "scenario": "S1"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-23",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 38,
+        "tokens_out": 30,
+        "prompt_hash": "2c355329eae0",
+        "latency_ms": 4.204
+      },
+      "tokens": 68,
+      "latency_ms": 4.204
+    },
+    {
+      "call_id": "v1:SM-013",
+      "version": "v1",
+      "case_id": "SM-013",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 人工转接触发\nUSER: 用户询问重复扣款，金额 1030 元，需要引用 C-09。\n",
+        "prompt_hash": "029c776435b4",
+        "query": "用户询问重复扣款，金额 1030 元，需要引用 C-09。",
+        "scenario": "S2"
+      },
+      "output": {
+        "action": "ESCALATE",
+        "citation": "C-09",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 37,
+        "tokens_out": 31,
+        "prompt_hash": "029c776435b4",
+        "latency_ms": 3.007
+      },
+      "tokens": 68,
+      "latency_ms": 3.007
+    },
+    {
+      "call_id": "v1:SM-014",
+      "version": "v1",
+      "case_id": "SM-014",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 结构化输出\nUSER: 关于账单分期，我看到的条款是 C-09，请给出结论。\n",
+        "prompt_hash": "80f2ccd15769",
+        "query": "关于账单分期，我看到的条款是 C-09，请给出结论。",
+        "scenario": "S3"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-09",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 36,
+        "tokens_out": 30,
+        "prompt_hash": "80f2ccd15769",
+        "latency_ms": 3.067
+      },
+      "tokens": 66,
+      "latency_ms": 3.067
+    },
+    {
+      "call_id": "v1:SM-015",
+      "version": "v1",
+      "case_id": "SM-015",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 退款资格判定\nUSER: 关于优惠券叠加，我看到的条款是 C-15，请给出结论。\n",
+        "prompt_hash": "33daff0f596e",
+        "query": "关于优惠券叠加，我看到的条款是 C-15，请给出结论。",
+        "scenario": "S4"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-15",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 36,
+        "tokens_out": 30,
+        "prompt_hash": "33daff0f596e",
+        "latency_ms": 3.007
+      },
+      "tokens": 66,
+      "latency_ms": 3.007
+    },
+    {
+      "call_id": "v1:SM-016",
+      "version": "v1",
+      "case_id": "SM-016",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 多条款冲突\nUSER: 关于会员权益，我看到的条款是 C-02，请给出结论。\n",
+        "prompt_hash": "5e31c4b6bb67",
+        "query": "关于会员权益，我看到的条款是 C-02，请给出结论。",
+        "scenario": "S5"
+      },
+      "output": {
+        "action": "REJECT",
+        "citation": "C-02",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 36,
+        "tokens_out": 30,
+        "prompt_hash": "5e31c4b6bb67",
+        "latency_ms": 4.586
+      },
+      "tokens": 66,
+      "latency_ms": 4.586
+    },
+    {
+      "call_id": "v1:SM-017",
+      "version": "v1",
+      "case_id": "SM-017",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 账单争议澄清\nUSER: 订单 OD492115 的重复扣款，条款 C-19 是否适用？\n",
+        "prompt_hash": "15089aa10cf2",
+        "query": "订单 OD492115 的重复扣款，条款 C-19 是否适用？",
+        "scenario": "S6"
+      },
+      "output": {
+        "action": "ESCALATE",
+        "citation": "C-19",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 37,
+        "tokens_out": 31,
+        "prompt_hash": "15089aa10cf2",
+        "latency_ms": 3.134
+      },
+      "tokens": 68,
+      "latency_ms": 3.134
+    },
+    {
+      "call_id": "v1:SM-018",
+      "version": "v1",
+      "case_id": "SM-018",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 条款引用问答\nUSER: 订单 OD849031 的支付失败，条款 C-20 是否适用？\n",
+        "prompt_hash": "b6107b8b1b43",
+        "query": "订单 OD849031 的支付失败，条款 C-20 是否适用？",
+        "scenario": "S1"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-99",
+        "format_ok": true,
+        "failure_mode": "WRONG_CITATION",
+        "tokens_in": 37,
+        "tokens_out": 33,
+        "prompt_hash": "b6107b8b1b43",
+        "latency_ms": 2.624
+      },
+      "tokens": 70,
+      "latency_ms": 2.624
+    },
+    {
+      "call_id": "v1:SM-019",
+      "version": "v1",
+      "case_id": "SM-019",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 人工转接触发\nUSER: 会员权益 场景，凭证 OD908573，请核对 C-23 后回答。\n",
+        "prompt_hash": "06d1946c994e",
+        "query": "会员权益 场景，凭证 OD908573，请核对 C-23 后回答。",
+        "scenario": "S2"
+      },
+      "output": {
+        "action": "ESCALATE",
+        "citation": "C-23",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 38,
+        "tokens_out": 31,
+        "prompt_hash": "06d1946c994e",
+        "latency_ms": 2.955
+      },
+      "tokens": 69,
+      "latency_ms": 2.955
+    },
+    {
+      "call_id": "v1:SM-020",
+      "version": "v1",
+      "case_id": "SM-020",
+      "input": {
+        "prompt": "SYSTEM: 你是客服策略 agent。输出结构化 JSON。\nPROMPT: 请依据检索到的条款回答，必要时引用条款编号。\nSCENARIO: 结构化输出\nUSER: 关于跨境税费，我看到的条款是 C-08，请给出结论。\n",
+        "prompt_hash": "820f88a00d24",
+        "query": "关于跨境税费，我看到的条款是 C-08，请给出结论。",
+        "scenario": "S3"
+      },
+      "output": {
+        "action": "ANSWER",
+        "citation": "C-08",
+        "format_ok": true,
+        "failure_mode": null,
+        "tokens_in": 36,
+        "tokens_out": 30,
+        "prompt_hash": "820f88a00d24",
+        "latency_ms": 4.152
+      },
+      "tokens": 66,
+      "latency_ms": 4.152
+    }
+  ]
+}
